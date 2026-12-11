@@ -1,8 +1,9 @@
 # Euler paths in TypeScript
 
-The code from the Euler paths video on the
-[MSC Labs YouTube channel](https://www.youtube.com/@msclabs): the rule that says whether a
-graph has a walk using every edge exactly once, and Hierholzer's algorithm that finds it.
+The code from the video
+[Euler paths: the rule, Fleury and Hierholzer, in TypeScript](https://youtu.be/_uQygtis8Wk)
+on the [MSC Labs YouTube channel](https://www.youtube.com/@msclabs): the rule that says whether
+a graph has a walk using every edge exactly once, and Hierholzer's algorithm that finds it.
 
 ## What is here
 
